@@ -1,3 +1,5 @@
+Source commit: https://github.com/viktoraxen/ComputerGrahpics/commit/4bcbd21fa9b1e7b95f83efcde8aa545b668dec32
+
 we added two more buffers for counting average and frames:
 
 ```cpp
